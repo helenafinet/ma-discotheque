@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artiste – Ma Discothèque</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" href="icons/icon-192x192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">🎵 Ma Discothèque</a>
+        <nav>
+            <a href="index.html" class="actif">Artistes</a>
+            <a href="albums.html">Albums</a>
+            <a href="formulaire.html">+ Ajouter un album</a>
+        </nav>
+    </header>
+
+    <main>
+        <p id="message" class="message">Chargement…</p>
+
+        <!-- Infos de l'artiste (remplies par artiste.js) -->
+        <div id="fiche" class="fiche"></div>
+
+        <!-- Les albums de l'artiste (remplis par artiste.js) -->
+        <h2>Ses albums</h2>
+        <div id="albums" class="grille"></div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/artiste.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <!-- viewport : indispensable pour que la page s'adapte aux smartphones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artistes – Ma Discothèque</title>
+
+    <!-- PWA : la « carte d'identité » de l'application -->
+    <link rel="manifest" href="manifest.json">
+    <!-- Couleur de la barre du navigateur sur mobile -->
+    <meta name="theme-color" content="#000000">
+    <!-- Icône de l'onglet et de l'écran d'accueil (iPhone) -->
+    <link rel="icon" href="icons/icon-192x192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête et menu (identiques sur toutes les pages) -->
+    <header>
+        <a href="index.html" class="logo">🎵 Ma Discothèque</a>
+        <nav>
+            <!-- class="actif" = le lien de la page actuelle est mis en couleur -->
+            <a href="index.html" class="actif">Artistes</a>
+            <a href="albums.html">Albums</a>
+            <a href="formulaire.html">+ Ajouter un album</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Les artistes</h1>
+
+        <!-- Message de chargement / d'erreur (géré par app.js) -->
+        <p id="message" class="message">Chargement…</p>
+
+        <!-- Les cartes des artistes seront ajoutées ici par artistes.js -->
+        <div id="artistes" class="grille"></div>
+    </main>
+
+    <!-- Le code commun d'abord, puis le code propre à cette page -->
+    <script src="js/app.js"></script>
+    <script src="js/artistes.js"></script>
+</body>
+</html>

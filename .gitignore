@@ -1,0 +1,12 @@
+# Fichiers que Git doit ignorer (ne pas envoyer sur GitHub)
+
+# Fichiers temporaires de SQLite
+*.db-journal
+
+# Réglages personnels de l'éditeur
+.vscode/
+
+# Fichiers système Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store
